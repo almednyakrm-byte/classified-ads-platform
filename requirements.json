@@ -1,0 +1,45 @@
+{
+  "project_name": "منصة إعلانات مبوبة مع نظام بحث متقدم",
+  "project_type": "classifieds",
+  "color_palette": "orange-500 and gray-200",
+  "modules": [
+    "ads",
+    "users",
+    "categories"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_ads",
+    "create_ad",
+    "edit_ad",
+    "categories",
+    "profile"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "list_ads",
+      "categories"
+    ],
+    "user": [
+      "index",
+      "list_ads",
+      "categories",
+      "create_ad",
+      "edit_ad",
+      "profile"
+    ],
+    "admin": [
+      "index",
+      "list_ads",
+      "categories",
+      "create_ad",
+      "edit_ad",
+      "profile",
+      "manage_users",
+      "manage_categories"
+    ]
+  }
+}
